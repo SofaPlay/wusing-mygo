@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/@wusing-ktv/song-source-sdk/market.schema.json",
+  "schemaVersion": 1,
+  "slug": "mygo",
+  "type": "song-source",
+  "summary": "搜索波点音乐歌曲、浏览歌手和榜单，按账号权益播放音频和 MV。",
+  "author": "WuSing",
+  "tags": [
+    "在线歌源"
+  ],
+  "platforms": [
+    "tv",
+    "server"
+  ],
+  "release": {
+    "fingerprint": "cc4ca454960fe2101098aa7b666518e963afd4e4fa568dd73cbf64d445385eff"
+  }
+}

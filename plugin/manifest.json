@@ -1,0 +1,38 @@
+{
+  "id": "org.wusing.mygo",
+  "name": "波点音乐",
+  "publisher": "WuSing QA",
+  "versionCode": 10000,
+  "minSdk": 12,
+  "maxSdk": 12,
+  "entry": "index.js",
+  "capabilities": [
+    "search",
+    "prepare",
+    "settings",
+    "singers",
+    "charts",
+    "versions",
+    "trackOfflineSaving",
+    "cursorPaging",
+    "chartDirectoryPaging",
+    "singerSearchCards",
+    "trackDetails",
+    "lyrics",
+    "mediaCandidates"
+  ],
+  "settingsMenu": {
+    "title": "波点音乐账号",
+    "value": "账号与登录"
+  },
+  "singerSearchOnly": true,
+  "versionName": "1.0.0",
+  "clientHeaders": [
+    "plat",
+    "ver",
+    "channel",
+    "devid",
+    "uid",
+    "token"
+  ]
+}
